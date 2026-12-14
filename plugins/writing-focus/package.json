@@ -1,0 +1,14 @@
+{
+  "name": "writing-focus",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "npm run check && esbuild src/main.ts --bundle --external:obsidian --external:@electron/remote --format=cjs --target=es2020 --outfile=main.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "obsidian": "1.16.0",
+    "typescript": "5.9.3"
+  }
+}

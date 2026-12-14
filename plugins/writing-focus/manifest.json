@@ -1,0 +1,9 @@
+{
+  "id": "writing-focus",
+  "name": "Writing Focus",
+  "version": "1.0.0",
+  "minAppVersion": "1.9.0",
+  "description": "Write in the active note in fullscreen with the rest of the workspace hidden.",
+  "author": "RikoTM",
+  "isDesktopOnly": true
+}

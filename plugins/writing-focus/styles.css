@@ -1,0 +1,38 @@
+/* Keep the editor in its existing split so the workspace needs no layout changes. */
+body.writing-focus-active :is(
+  .titlebar,
+  .workspace-ribbon,
+  .workspace-split.mod-sidedock,
+  .sidebar-toggle-button,
+  .status-bar
+),
+body.writing-focus-active .workspace-split.mod-root :is(
+  .workspace-tab-header-container,
+  .workspace-leaf-resize-handle,
+  .workspace-tabs:not(:has(.writing-focus-leaf)),
+  .workspace-split:not(:has(.writing-focus-leaf)),
+  .workspace-leaf:not(.writing-focus-leaf)
+),
+body.writing-focus-active .writing-focus-leaf > .workspace-leaf-content > .view-header {
+  display: none !important;
+}
+
+body.writing-focus-active .app-container {
+  padding-top: 0;
+}
+
+body.writing-focus-active .writing-focus-leaf {
+  --file-line-width: 46rem;
+}
+
+body.writing-focus-active .writing-focus-leaf .cm-content::spelling-error {
+  text-decoration: none;
+}
+
+body.writing-focus-active .writing-focus-leaf :is(
+  .markdown-source-view.mod-cm6 .cm-sizer,
+  .markdown-preview-view > .markdown-preview-sizer
+) {
+  max-width: var(--file-line-width);
+  margin-inline: auto;
+}
