@@ -1,0 +1,93 @@
+.modal.writing-review {
+  width: min(42rem, 92vw);
+}
+
+.writing-review .wr-meta,
+.writing-review .wr-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--size-4-2);
+}
+
+.writing-review .wr-meta {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  margin-bottom: var(--size-4-2);
+}
+
+.writing-review progress {
+  display: block;
+  width: 100%;
+  height: 4px;
+}
+
+.writing-review .wr-context,
+.writing-review .wr-list {
+  max-height: 36vh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.writing-review .wr-context {
+  background: var(--background-secondary);
+  font: 1.05em/1.65 var(--font-text);
+  padding: var(--size-4-4);
+  border-radius: var(--radius-m);
+  margin-top: var(--size-4-2);
+}
+
+.writing-review mark {
+  background: color-mix(in srgb, var(--interactive-accent) 30%, transparent);
+  color: var(--text-normal);
+  border-bottom: 2px solid var(--interactive-accent);
+  border-radius: var(--radius-s);
+}
+
+.writing-review .wr-context mark {
+  font-weight: var(--font-semibold);
+}
+
+.writing-review summary {
+  cursor: pointer;
+  color: var(--text-accent);
+}
+
+.writing-review .wr-change ins,
+.writing-review .wr-change del {
+  min-width: 0;
+}
+
+.writing-review textarea {
+  display: block;
+  margin-block: var(--size-4-2);
+  min-height: 5em;
+  width: 100%;
+  resize: vertical;
+  font: 1em/1.5 var(--font-text);
+}
+
+.writing-review .wr-actions {
+  justify-content: flex-end;
+  margin-top: var(--size-4-4);
+}
+
+.writing-review .wr-change {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  gap: var(--size-4-3);
+  padding-block: var(--size-4-3);
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.writing-review ins {
+  color: var(--text-success);
+  text-decoration: none;
+}
+
+.writing-review del {
+  color: var(--text-muted);
+}

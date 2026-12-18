@@ -1,0 +1,9 @@
+{
+  "id": "writing-review",
+  "name": "Writing Review",
+  "version": "1.0.0",
+  "minAppVersion": "1.11.4",
+  "description": "Proofread English drafts offline and review one suggested edit at a time, with optional AI feedback.",
+  "author": "RikoTM",
+  "isDesktopOnly": true
+}
