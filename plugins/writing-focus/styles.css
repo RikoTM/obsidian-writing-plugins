@@ -29,6 +29,42 @@ body.writing-focus-active .writing-focus-leaf .cm-content::spelling-error {
   text-decoration: none;
 }
 
+.writing-focus-stats {
+  display: flex;
+  flex-wrap: wrap;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25em;
+  padding: 0.5em 1em 0.75em;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+  pointer-events: none;
+}
+
+.writing-focus-stats > [hidden] {
+  display: none;
+}
+
+.writing-focus-stats button.clickable-icon:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  pointer-events: auto;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  color: inherit;
+  cursor: pointer;
+}
+
+.writing-focus-stats svg {
+  display: block;
+  width: 1em;
+  height: 1em;
+}
+
 body.writing-focus-active .writing-focus-leaf :is(
   .markdown-source-view.mod-cm6 .cm-sizer,
   .markdown-preview-view > .markdown-preview-sizer

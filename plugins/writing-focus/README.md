@@ -33,3 +33,18 @@ For installation and updates inside Obsidian, use a dedicated GitHub release rep
 1. In **Settings → Hotkeys**, search for **Writing Focus: Toggle focus mode** and assign a shortcut.
 2. Open a Markdown note in the main window. Use the shortcut or run the command from the command palette.
 3. Use the same shortcut or press `Esc` to return to your workspace. If you switch to another Markdown note through the quick switcher, focus follows it. Switching away from Markdown exits focus mode.
+
+### Timer and word counts
+
+Choose which displays appear under **Settings → Writing Focus**. All three start hidden and can be toggled independently from the command palette. Obsidian remembers your choices for this vault.
+
+| Command | What it does |
+| --- | --- |
+| Toggle session timer | Show or hide elapsed time. The timer starts when you enter focus mode. |
+| Pause or resume session timer | Stop or restart the clock from the displayed time. You can also click the timer. |
+| Toggle word count | Show or hide the active note’s total word count. |
+| Toggle session word count | Show or hide the words added across notes in this session. |
+
+Assign shortcuts under **Settings → Hotkeys**. Hiding the timer preserves its running or paused state. Both word counts keep tracking edits while the timer is paused. Exiting focus mode resets the session.
+
+The session counter compares each word’s frequency with its frequency when you first opened that note during the session. It counts additional occurrences, including pasted words. Removing new words or undoing an insertion reduces the count. Deleting unrelated pre-existing text, moving words within a note, and changing capitalization leave it alone. Both counters exclude YAML frontmatter.
